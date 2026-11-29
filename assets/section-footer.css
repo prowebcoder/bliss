@@ -589,3 +589,4 @@
     }
   }
 }
+/* BlissThera fix: keep footer social icons and Follow on Shop above the newsletter background on desktop */ @media screen and (min-width: 750px) { .footer-block--newsletter .footer__list-social, .footer-block--newsletter .footer__follow-on-shop { position: relative; z-index: 1; } }
